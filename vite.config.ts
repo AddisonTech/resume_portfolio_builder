@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: '/resume-portfolio-builder/',
+  base: '/resume_portfolio_builder/',
   plugins: [react()],
   build: {
     outDir: 'dist',
